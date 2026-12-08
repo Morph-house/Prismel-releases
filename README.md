@@ -32,3 +32,4 @@
 - 사진은 폰 밖으로 나가지 않습니다. 저장할 때 위치(GPS) 정보는 옮기지 않습니다.
 - 사진 고르기 화면에 광고가 하나 들어갑니다. 사진을 편집하는 화면에는 광고가 없습니다.
 - Yddrasil 요정 시리즈의 앱입니다.
+- [개인정보 처리방침](https://morph-house-github-io.pages.dev/privacy.html#prismel)
